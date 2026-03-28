@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+
+    <section class="container">
+        <nav class="navbar">
+
+            <img src="logo.png" class="logo" alt="learnpress logo">
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="login.html" class="login">Login</a></li>
+                <li><a href="signup.html" class="signup">Sign Up</a></li>
+            </ul>
+
+        </nav>
+
+        <div class="login-container">
+            <div class="login-box">
+                <h2>Login</h2>
+
+                <form id="loginForm">
+                    <!-- Email -->
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="input-group">
+                        <label id=>Password</label>
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                    </div>
+
+                    <!-- Remember + Forgot -->
+                    <div class="options">
+                        <label>
+                            <input type="checkbox"> Remember Me
+                        </label>
+                        <a href="forgot-password.html">Forgot Password?</a>
+                    </div>
+
+                    <!-- Log in -->
+                    <button type="submit" class="login-btn">Login</button>
+
+                    <!-- Signup Link -->
+                    <p class="signup-link">
+                        Don't have an account? <a href="signup.html">Sign Up</a>
+                    </p>
+                </form>
+
+            </div>
+        </div>
+
+    </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            
+            <div class="footer-brand">
+                <h2>LearnPress</h2>
+                <p>Building modern solutions for your digital success.</p>
+            </div>
+
+            <!-- Navigation Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Social links -->
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://x.com/home"><img src="x=icon.png" alt=""></a>
+                    <a href="https://www.instagram.com/"><img src="ig=icon.png" alt=""></a>
+                    <a href="https://www.linkedin.com/"><img src="in=icon.png" alt=""></a>
+                    <a href="https://www.pinterest.com/"><img src="pin=icon.png" alt=""></a>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="footer-bottom">© 2026 LearnPress All rights reserved.</p>
+    </footer>
+
+</body>
+<script src="script.js"></script>
+</html>

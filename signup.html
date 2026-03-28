@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="container">
+        <nav class="navbar">
+
+            <img src="logo.png" class="logo" alt="learnpress logo">
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="login.html" class="login">Login</a></li>
+                <li><a href="signup.html" class="signup">Sign Up</a></li>
+            </ul>
+
+        </nav>
+
+        <div class="signup-container">
+            <div class="signup-box">
+                <h2>Create Account</h2>
+
+                <form id="signupForm">
+                    <!-- Full Name -->
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <div class="input-group">
+                        <label>Confirm Password</label>
+                        <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+                    </div>
+
+                    <!-- Sign Up Button -->
+                    <button type="submit" class="signup-btn">Sign Up</button>
+
+                    <!-- Login Link -->
+                    <p class="login-link">
+                        Already have an account? <a href="login.html">Login</a>
+                    </p>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+    
+            <div class="footer-brand">
+                <h2>LearnPress</h2>
+                <p>Building modern solutions for your digital success.</p>
+            </div>
+
+            <!-- Navigation Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="features">Features</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://x.com/home"><img src="x=icon.png" alt=""></a>
+                    <a href="https://www.instagram.com/"><img src="ig=icon.png" alt=""></a>
+                    <a href="https://www.linkedin.com/"><img src="in=icon.png" alt=""></a>
+                    <a href="https://www.pinterest.com/"><img src="pin=icon.png" alt=""></a>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="footer-bottom">© 2026 LearnPress All rights reserved.</p>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>
